@@ -1,0 +1,31 @@
+import random 
+def dcgame ():
+    print ("--------------DICE GAME BEGINS--------------")
+    c=0
+    u=0
+    for i in range (3):
+        print ("PRESS ENTER TO ROLL YOUR DICE !!!!")
+        user=int (input("ENTER A RANDOM NO BETWEEN 1 TO 6 FOR THE DICE GAME: "))
+        if user>6:
+            print ("INVALID INPUT")
+            print ("USER WINS!!!!!!! CAUSE YOU BROKE THE RULES")
+            break
+        comp=random.randint(1,6)
+        print ("COMPUTER'S NO IS: ",comp)
+        if (user>comp):
+            print ("USER WINS THE ROUND!!")
+            u+=1
+        elif (comp>user):
+            print ("COMPUTER WINS THIS ROUND!!")
+            c+=1
+        else :
+            print ("DRAWWWWWWW")
+        print ("SCORES ARE:-  USER:",u,"COMP:",c)
+        if (c>u):
+            print ("COMPUTER WINS THE DICE GAME!!")
+        elif (u>c):
+            print ("USER WINS THE DICE GAME!!")
+        else: 
+            print ("THE DICE GAME BECOMES DRAW!!!!!!!!!!!!!")
+    print ("--------------DICE GAME ENDS--------------")
+dcgame()
